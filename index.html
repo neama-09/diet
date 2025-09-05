@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diet Form</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <form>
+        <h1>DIET FORM</h1> <br>
+
+        <!-- Personal Details Table -->
+        <fieldset>
+            <legend>PERSONAL DETAILS</legend>
+            <table>
+                <tr>
+                    <td><label for="name">NAME:</label></td>
+                    <td><input type="text" id="name" name="name"></td>
+                    <td><label for="age">AGE:</label></td>
+                    <td><input type="text" id="age" name="age"></td>
+                </tr>
+                <tr>
+                    <td><label for="weight">WEIGHT:</label></td>
+                    <td><input type="text" id="weight" name="weight"></td>
+                    <td><label for="gender">GENDER:</label></td>
+                    <td>
+                        <select id="gender" name="gender">
+                            <option value="1">Male</option>
+                            <option value="2">Female</option>
+                            <option value="3">Others</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="diabetes">Do you have diabetes?</label></td>
+                    <td>
+                        <select id="diabetes" name="diabetes">
+                            <option value="1">YES</option>
+                            <option value="2">NO</option>
+                        </select>
+                    </td>
+                    <td><label for="bp">Do you have blood pressure?</label></td>
+                    <td>
+                        <select id="bp" name="bp">
+                            <option value="1">YES</option>
+                            <option value="2">NO</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4">
+                        <input type="radio" name="foodtype" value="vegetarian">Vegetarian
+                        <input type="radio" name="foodtype" value="non-vegetarian">Non-Vegetarian
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <!-- Food Details Table with Calorie Count -->
+        <fieldset>
+            <legend>FOOD DETAILS</legend>
+            <table border="1">
+                <tr>
+                    <th>MEALS</th>
+                    <th>DESCRIPTION</th>
+                    <th>CALORIE COUNT (kcal)</th>
+                </tr>
+                <tr>
+                    <td>Breakfast</td>
+                    <td><input type="text" name="breakfast_desc"></td>
+                    <td><input type="number" name="breakfast_cal"></td>
+                </tr>
+                <tr>
+                    <td>Lunch</td>
+                    <td><input type="text" name="meals_desc"></td>
+                    <td><input type="number" name="meals_cal"></td>
+                </tr>
+                <tr>
+                    <td>Evening Snacks</td>
+                    <td><input type="text" name="snacks_desc"></td>
+                    <td><input type="number" name="snacks_cal"></td>
+                </tr>
+                <tr>
+                    <td>Dinner</td>
+                    <td><input type="text" name="dinner_desc"></td>
+                    <td><input type="number" name="dinner_cal"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <!-- Diet Preferences -->
+        <fieldset>
+            <legend>DIET PREFERENCES</legend>
+            <label><input type="checkbox" name="pref" value="Sugar-free">Sugar-free</label>
+            <label><input type="checkbox" name="pref" value="Fibre-rich">Fibre-rich</label>
+            <label><input type="checkbox" name="pref" value="Low-carb">Low-carb</label>
+            <label><input type="checkbox" name="pref" value="Gluten-free">Gluten-free</label>
+            <label><input type="checkbox" name="pref" value="Vitamin-enriched">Vitamin-enriched</label>
+            <label><input type="checkbox" name="pref" value="High-protein">High-protein</label>
+            <label><input type="checkbox" name="pref" value="Low fat">Low fat</label>
+            <label><input type="checkbox" name="pref" value="Dairy-free">Dairy-free</label>
+        </fieldset>
+
+        <!-- Buttons -->
+        <div class="center-buttons">
+            <input type="reset" value="RESET">
+            <input type="submit" value="SUBMIT">
+        </div>
+
+        <!-- Good Food Habits Section with Images -->
+        <fieldset>
+            <legend>GOOD FOOD HABITS</legend>
+            <div class="food-images">
+                <img src="1.jpg" alt="Healthy Food 1">
+                <img src="2.jpg" alt="Healthy Food 2">
+                <img src="3.jpg" alt="Healthy Food 3">
+            </div>
+        </fieldset>
+<div class="footer">
+    <p class="dev-text">Developed by <span>NEAMA MT</span></p>
+    <img src="nma.jpg" alt="Developed by NEAMA MT">
+</div>
+    </form>
+</body>
+</html>
